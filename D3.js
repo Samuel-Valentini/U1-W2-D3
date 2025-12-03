@@ -1,4 +1,4 @@
-console.log("online");
+// console.log("online");
 
 const starWarsCharacters = [
   {
@@ -108,7 +108,7 @@ const starWarsCharacters = [
 */
 
 const charactersNames = [];
-console.log(charactersNames);
+// console.log(charactersNames);
 
 /* ESERCIZIO 2
   Utilizzando un ciclo for, cicla l'array "starWarsCharacters".
@@ -119,7 +119,7 @@ console.log(charactersNames);
 for (let i = 0; i < starWarsCharacters.length; i++) {
   charactersNames[i] = starWarsCharacters[i].name;
 }
-console.log(charactersNames);
+// console.log(charactersNames);
 
 /* ESERCIZIO 3
   Seguendo i passaggi precedenti crea un nuovo array chiamato "femaleCharacters" e inserisci al suo interno tutti gli oggetti femminili.
@@ -130,7 +130,7 @@ for (let i = 0; i < starWarsCharacters.length; i++) {
     femaleCharacters.push(starWarsCharacters[i]);
   }
 }
-console.log(femaleCharacters);
+// console.log(femaleCharacters);
 
 /* ESERCIZIO 4
   Crea un oggetto "eyeColor" che abbia le seguenti proprietà: blue, yellow, brown, red, blue-gray.
@@ -145,7 +145,7 @@ const eyeColor = {
   "blue-gray": [],
 };
 
-console.log(eyeColor);
+// console.log(eyeColor);
 
 /* ESERCIZIO 5
   Utilizza uno switch statement per inserire uno ad uno gli oggetti dei personaggi di "starWarsCharacters" negli array relativi al colore degli occhi precedentemente creati.
@@ -172,7 +172,7 @@ for (let i = 0; i < starWarsCharacters.length; i++) {
   }
 }
 
-console.log(eyeColor);
+// console.log(eyeColor);
 
 /* ESERCIZIO 6
   Usa un while loop per calcolare la massa totale dell'equipaggio. Salvala in una variabile chiamata "crewMass".
@@ -186,7 +186,7 @@ while (numero < starWarsCharacters.length) {
   numero++;
 }
 
-console.log(crewMass);
+// console.log(crewMass);
 
 /* ESERCIZIO 7
   Crea uno if/else statement per rivelare la tipologia di carico, utilizzando la massa totale, di un'ipotetica astronave contenente i personaggi dell'array "starWarsCharacters".
@@ -221,7 +221,7 @@ while (numero < starWarsCharacters.length) {
   numero++;
 }
 
-console.log(crewMass);
+// console.log(crewMass);
 
 if (crewMass < 500) {
   console.log("Ship is under loaded");
@@ -243,7 +243,7 @@ for (let i = 0; i < starWarsCharacters.length; i++) {
   if (starWarsCharacters[i].gender === "n/a") {
     starWarsCharacters[i].gender = "robot";
   }
-  console.log(starWarsCharacters[i].name, starWarsCharacters[i].gender);
+  // console.log(starWarsCharacters[i].name, starWarsCharacters[i].gender);
 }
 
 /* --EXTRA-- ESERCIZIO 9
@@ -259,18 +259,18 @@ for (let i = 0; i < femaleCharacters.length; i++) {
       charactersNames.splice(n, 1);
     }
   }
-  console.log(i);
+  // console.log(i);
 }
 
 console.log(charactersNames.length);
-console.log(charactersNames);
+// console.log(charactersNames);
 
 /* --EXTRA-- ESERCIZIO 10
   Crea una funzionalità che selezioni un elemento casuale dall'array "starWarsCharacters" e ne stampi in console le proprietà in modo discorsivo (a tuo piacimento).
 */
 
 const randomNumber = Math.floor(Math.random() * starWarsCharacters.length);
-console.log(randomNumber);
+// console.log(randomNumber);
 
 // console.log(
 //   starWarsCharacters[randomNumber].name +
